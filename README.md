@@ -74,7 +74,7 @@ stock-market-insights-chatbot/
 
 
 🧑‍💻 Contributors
-👨‍💻 Chetan Santosh Agrawal
+👨‍💻 Abhishek Vikram Bobade 
 👨‍💻 Team Fantastic Fours
 
 
